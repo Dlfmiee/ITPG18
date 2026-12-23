@@ -1430,7 +1430,7 @@ void display_catalog(struct Service services[], int service_count) {
          "============\n");
 
   // Display the available discounts and additional charges
-  printf("Student Discount: 10%%\n");
+  printf("Student Discount: 10%\n");
   printf("Optional Finishing Fee: RM 2.00 per order\n");
 }
 

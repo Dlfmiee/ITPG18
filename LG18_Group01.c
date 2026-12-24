@@ -911,7 +911,7 @@ void place_order(struct Service services[], int service_count,
   new_order.copies = read_int(1, 10000);
 
   // Ask whether the customer qualifies for the 10% student discount
-  is_student = read_yes_no("Valid university student? (10%% discount) (Y/N): ");
+  is_student = read_yes_no("Valid university student? (10% discount) (Y/N): ");
 
   // Ask whether the customer wants the additional finishing service
   want_finishing = read_yes_no("Add finishing service? (+RM 2.00) (Y/N): ");
@@ -1430,7 +1430,7 @@ void display_catalog(struct Service services[], int service_count) {
          "============\n");
 
   // Display the available discounts and additional charges
-  printf("Student Discount: 10%\n");
+  printf("Student Discount: 10%%\n");
   printf("Optional Finishing Fee: RM 2.00 per order\n");
 }
 
